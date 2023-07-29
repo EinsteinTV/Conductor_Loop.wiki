@@ -8,4 +8,7 @@ The calculation is numeric utilizing the Biot-Savart-law. Between each node 1000
 
 **IMPORTANT:** The calculation starts at the first node and ends at the last node.\
 **IMPORTANT:** Changing the radius resets the shape to a circle.\
-**IMPORTANT:** Toggeling the linear/spline mode resets the shape to a circle.
+**IMPORTANT:** Toggling the linear/spline mode resets the shape to a circle.\
+\
+\
+The project is written in python and packed with pyinstaller.
