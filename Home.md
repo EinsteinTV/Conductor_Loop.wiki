@@ -6,6 +6,6 @@ Pressing ALT and the middle mouse button resets the zoom applied by the mouse wh
 
 The calculation is numeric utilizing the Biot-Savart-law. Between each node 1000 calculation points are set.
 
-**IMPORTANT:** The calculation starts at the first node and ends at the last node.
-**IMPORTANT:** Changing the radius resets the shape to a circle
-**IMPORTANT:** Toggeling the linear/spline mode resets the shape to a circle
+**IMPORTANT:** The calculation starts at the first node and ends at the last node.\
+**IMPORTANT:** Changing the radius resets the shape to a circle.\
+**IMPORTANT:** Toggeling the linear/spline mode resets the shape to a circle.
